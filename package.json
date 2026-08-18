@@ -1,0 +1,9 @@
+﻿{
+  "name": "workspace-temp-redirect",
+  "version": "1.0.0",
+  "description": "DSH host plugin: redirects every session's write/edit inside any workspace into <workspace>/deepseekHarnessTemp",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT"
+}
