@@ -1,0 +1,2 @@
+# deepSeekHarnessPlugin
+自己使用的deepseekHarness插件
